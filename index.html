@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .main{
+            height: 800px;
+            width: 100%;
+            background-image: url(https://imgs.search.brave.com/ZuqabbnPSJxzeFmMgxFUlgxmlqEQcbnD5aDwu1tE49w/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzI0LzE3Lzc1/LzM2MF9GXzYyNDE3/NzU3M18yN3VTcWhG/ZzM3bnU4YVZLVmRm/NVhONEJCckk3SkxH/Ti5qcGc);
+           background-repeat: no-repeat;
+           background-size:100%;
+        }
+        @media (max-width:720px) {
+
+            .main{
+                
+                background-image: url(https://imgs.search.brave.com/ZuqabbnPSJxzeFmMgxFUlgxmlqEQcbnD5aDwu1tE49w/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzI0LzE3Lzc1/LzM2MF9GXzYyNDE3/NzU3M18yN3VTcWhG/ZzM3bnU4YVZLVmRm/NVhONEJCckk3SkxH/Ti5qcGc);
+           background-repeat: no-repeat;
+           background-size:100% 100%;
+        }
+    }
+       .main ul{
+            width: 100%;
+            display: flex;
+            /* justify-content:end; */
+            gap: 5px;
+            /* overflow: hidden; */
+        }
+        ul li{
+            list-style-type: none;
+            margin-left: 20px;
+            padding-top: 10px;
+            /* width: 100px; */
+        }
+        ul li a{
+            width: 50px;
+             text-decoration: none;
+             text-align: right;
+             font-size:20px;
+             color:white; 
+             background-image: url(https://imgs.search.brave.com/AO0PVQXGU_h-h0-5Z-9WOs0BWCCcQf45fejkaF_wx_E/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/cGl4YWJheS5jb20v/cGhvdG8vMjAyMi8w/OC8wOC8xOS8zNi9s/YW5kc2NhcGUtNzM3/MzQ4NF82NDAuanBn);
+             background-size: 300px;
+             background-clip: text;
+             color: transparent;
+             
+        }
+        ul li a:hover{
+            background-color: magenta;
+            font-size: 22px;
+            text-shadow: 2px 1px 2px;
+        }
+        .two{
+            width: 100%;
+            margin:150px auto;
+           
+        }
+        
+        .two h1{
+           font-size: 40px;
+           text-align-last: center;
+            font-weight: bold;
+            background: linear-gradient(135deg, #ffffff, #5E5E5E, #ffffff);
+            background-clip: text;
+            color: transparent;
+            background-size: 200% 100%;
+            /* background: conic-gradient(from 0deg,#FF9933,#FFFFFF,#138808,#000080,#00FFFF,#FF9933);
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow:0 0 5px #FF9933,0 0 10px #FF9933,0 0 20px #138808,0 0 40px #000080,0 0 60px #00FFFF;*/
+            animation: glowRotate 5s linear infinite; 
+
+        }
+        @keyframes glowRotate
+         {
+            0% {
+    background-position: 200% 0; /* Start the gradient off-screen to the right */
+  }
+  100% {
+    background-position: -200% 0; /* Move the gradient off-screen to the left */
+  }
+}
+
+
+        .two p{
+               text-align: center;
+            color: transparent;
+            font-size: 40px;
+            text-transform: capitalize;
+            background-image: url(https://imgs.search.brave.com/STCfUuPbHCIgrLhWu9KC1zrN-IcWwnwnK8deXTV22BU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9iaWxs/aW9uaW1hZ2UuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIz/LzA3L3dhbGxwYXBl/ci1pbWFnZXMtb2Yt/bmF0dXJlLmpwZw);
+            background-repeat: no-repeat;
+            background-clip: text;
+             background-size:100% 100px;
+
+            /* background-position: -600px; */
+
+            background-clip: text;
+            color: transparent;
+            animation-name: move;
+            animation-duration: 20s;
+            animation-delay: 0.001s;
+            animation-timing-function:linear;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+        }
+
+
+                  /* @keyframes move {
+                    0%{
+                        background-position:-600px;
+                    }
+                    50%{
+                        background-position: 600px;
+                    }
+                    100%{
+                        background-position: -600px;
+                    }
+                  } */
+        .cont{
+            height: 100px;
+            width: 100%;
+        }
+        .list1 li ::after{
+            content: "";
+            height: 2px;
+            width: 0px;
+            background-color: mediumspringgreen;
+            display: block;
+            
+        }
+            .list1 li a:hover::after{
+            transition: all 0.4s linear;
+            width: 100%;
+            margin: auto;
+        }
+        .list1 li :hover{
+            background-color: black;
+        }
+        .list1 li a:hover{
+            color: white;
+        }
+   
+        .cont1 {
+            height: 200px;
+            width: 50%;
+            display: flex;
+            /* float: left; */
+        }
+        .cont1 img{
+            /* float: left; */
+            height: 200px;
+            width: 200px;
+        }
+        .count1 img:hover{
+            
+            transition:all 2s linear;
+        }
+        .cont1 p{
+              background-color:aqua ;
+        }
+        .cont2{
+            height: 200px;
+            width: 50%;
+            display: flex;
+        }
+        .cont2 img{
+            height: 200px;
+            width: 200px;
+        }
+        .cont2 p{
+            background-color: aqua;
+        }
+        .one{
+            /* height: 100px;
+            width: 200px; */
+            background-color:white;
+            box-shadow: 3px 4px 2px green;
+            overflow: auto;
+            
+        }
+        .one p{
+            padding-top: 5px;
+        }
+        @media (max-width:720px) {
+            .main{
+                grid-template-columns: 48% 48%;
+            grid-template-rows:19% 19% 19% 19% 19%;
+            gap: 5px;
+            }
+        }
+        .one img{
+           float: left;
+           margin: 5px;
+        }
+         
+        .cont{
+            height: auto;
+            width: 100%;
+            border: 2px solid red;
+            display: grid;
+            grid-template-columns: 33% 33% 33%;
+            grid-template-rows: 33% 33% 33%;
+            gap: 5px;
+        }
+
+        @media (max-width:720px) {
+
+                .cont{
+                    /* width: 100%; */
+            /* display: grid; */
+            justify-content: center;
+            grid-template-columns: 48% 48% ;
+            grid-template-rows: 16% 16% 16% 16% 16% 16%  ;
+            gap: 5px;
+        }
+        
+        .one img{
+            width: 100%;
+        }
+            
+        }
+                @media (max-width:420px) {
+            .cont{
+                /* width: 100%; */
+                /* display: grid; */
+                justify-content: center;
+                grid-template-columns: 98%;
+                grid-template-rows: 11% 11% 11% 11% 11% 11% 11% 11% 11%;
+            }
+            .one img{
+                width: 100%;
+            }
+            
+
+        }
+        .one a img:hover{
+            transition: all 0.1s linear;
+            transform: perspective(500px);
+            transform: scale(1.1);
+            
+
+        }
+        .one a{
+            overflow: hidden;
+        }
+        #para p {
+            color: white;
+            font-size: x-large;
+        }
+        #para1 p{
+            color: white;
+            font-size: x-large;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <ul class="list1">
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Services</a></li>
+            <li><a href="">Channel</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+        <div class="two">
+            <h1>Hello</h1>
+            <p>welcome to my first website:👾</p>
+        </div>
+         <div id="para">
+        <p>
+            <b>Afforestation is the process of planting trees in an area where there was no forest or where forests have been lost for a long time. It is an important environmental practice aimed at increasing green cover and restoring ecological balance.</b>
+            <br>
+
+ <b>Effects of Afforestation</b>
+ <br>
+ <hr color="white">
+ <br><br>
+    </div>
+    <div id="para1">
+        <p><b>Benefits of Planting Trees</b>
+
+Planting trees offers both environmental and social benefits. Trees provide oxygen, shade, and clean air, making the surroundings healthier for humans. They also support wildlife by providing food and shelter. Economically, trees can provide resources such as fruits, timber, and medicinal products.
+
+Trees also improve mental well-being by creating peaceful and green spaces. In cities, they help reduce noise pollution and enhance the beauty of the environment. Overall, afforestation contributes to sustainable development and a better quality of life.</p>
+    </div>
+    </div>
+      </div>
+      x
+    <div class="cont">
+                <div class="one">
+           <a href=""> <img src="./nature img/Valley-of-Flowers-Uttarakhand-Flickr-ggt.jpeg" alt="" height="90px" width="100px"></a>
+            <p>Though India’s natural beauty is often overshadowed by her architecture, history and culture, the real gem of the subcontinent is arguably her remarkable array of flora and fauna. It’s a little known fact, but India is home to a whopping 7% of the world’s biodiversity!
+Few places in the world offer the broad range of wildlife viewing opportunities that India does, from legendary megafauna such as the Bengal Tiger and Asian Elephant to the equally delightful 1300+ bird species that call the country home.</p>
+        </div>
+        <div class="one">   
+            <a href=""><img src="https://imgs.search.brave.com/k3WBHs1RXpI50RBnr1JBnq24FrlhjVlgHbs0lwXJ048/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9udXJz/ZXJ5bGl2ZS5jb20v/Y2RuL3Nob3AvcHJv/ZHVjdHMvbnVyc2Vy/eWxpdmUtbmVlbS10/cmVlLWF6YWRpcmFj/aHRhLWluZGljYS1w/bGFudC0xXzUyNXg3/MDAuanBnP3Y9MTYz/NDIyNDc3NQ" alt="" height="90px" width="100px"></a>
+            <p>🌿 Neem Tree (नीम)
+                <br>
+                <br>
+The Neem Tree (Azadirachta indica) is widely known as a natural healer and is often called the “village pharmacy.” Almost every part of this tree—leaves, bark, and seeds—has medicinal value. It is used in Ayurveda, skincare, and agriculture as a natural pesticide, and it also helps purify the air
+            </p></div>
+        <div class="one">   
+            <a href=""><img src="https://imgs.search.brave.com/oOsl9LkDZ1pJdFWSNU3nivQ3tV10LqIwQxKPgsudzwM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzE1Lzc3LzIzLzc4/LzM2MF9GXzE1Nzcy/Mzc4NThfQTBFd1B5/ZGNQTWJrMkF3Ymkw/NzdGZGdFOFBnNm5v/cksuanBn" alt="" height="90px" width="100px"></a>
+            <p>🌳 Banyan Tree (बरगद)
+                 <br>
+                <br>
+The Banyan Tree (Ficus benghalensis) is the national tree of India and is famous for its massive canopy and hanging aerial roots that grow into new trunks. It provides shelter to birds, animals, and travelers, making it an important part of rural life. This tree helps prevent soil erosion and symbolizes longevity, strength, and stability in Indian culture</p></div>
+        <div class="one">   
+            <a href=""><img src="https://imgs.search.brave.com/f_8a6XQvab379QUO3W-ftuOYXsEOxl4RoICRXfJ6f8A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudG9paW1nLmNv/bS90aHVtYi9pbWdz/aXplLTIzNDU2LG1z/aWQtMTE1MjM2NTAz/LHdpZHRoLTYwMCxy/ZXNpemVtb2RlLTQv/cGVlcGFsLXRyZWUu/anBn" alt="" height="90px" width="100px"></a>
+            <p> 🌳 Peepal Tree (पीपल)
+                 <br>
+                <br>
+The Peepal Tree (Ficus religiosa) is one of the most sacred trees in India and is deeply connected to spirituality and religion. It is believed to improve air quality and support biodiversity by providing a habitat for many living organisms. The tree is often found near temples and is associated with peace and enlightenment.</p></div>
+        <div class="one">   
+           <a href=""> <img src="https://imgs.search.brave.com/6zEbx32lwDYD4SwpLG0pUf6JgbFTaXNHJqDit6xvzM0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE2/MTg3MzQwNi9waG90/by9hLWNsb3NlLXVw/LXZpZXctb2YtYS1t/YW5nby10cmVlLXdp/dGgtZ3JlZW4tbWFu/Z29lcy1ncm93bi1p/bi10aGUtdHJvcGlj/YWwtY2xpbWF0ZXMt/b2YtaW5kaWEud2Vi/cD9hPTEmYj0xJnM9/NjEyeDYxMiZ3PTAm/az0yMCZjPU5NcXNJ/bmNrYWRkN0Fhek92/cTdheFFYa1JEcTd4/Y2YwOHVtQXBZSG5l/cUk9" alt="" height="90px" width="100px"></a>
+            <p>🥭 Mango Tree (आम)
+                 <br>
+                <br>
+The Mango Tree (Mangifera indica) is highly valued in India for both its fruit and cultural importance. Known as the “king of fruits,” mangoes are loved across the country. The tree provides shade, food, and economic value, while its leaves are commonly used in festivals and decorations.</p></div>
+        <div class="one">   
+            <a href=""><img src="https://imgs.search.brave.com/SA5EhZd9x5MTt7-Q8WLWaCjtzP1k5PtLHg61tXRVf58/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zaG9w/ZXF1by5jb20vY2Ru/L3Nob3AvYXJ0aWNs/ZXMvQ292ZXJfMTQy/OTIxMjctNDAzNC00/MTA5LTg0ODctZTMx/MzdiYmRhMzQ5Lmpw/Zz92PTE3MDU4MDU2/NzImd2lkdGg9MTYw/MA" alt="" height="90px" width="100px"></a>
+            <p>🌴 Coconut Tree (नारियल)
+
+                 <br>
+                <br>
+The Coconut Tree (Cocos nucifera) is often called the “tree of life” because every part of it is useful. From coconut water and oil to fiber and wood, it plays a vital role in daily life, especially in coastal regions of India. It also holds religious importance in many Indian traditions</p></div>
+        <div class="one">   
+            <a href=""><img src="https://imgs.search.brave.com/T0-UQUrttVzMAfR4wGlNSHCZJ-uNlRzTZ33r6_QgryM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/bGF3bnNhbmRsYW5k/c2NhcGVzLmJpei93/cC1jb250ZW50L3Vw/bG9hZHMvMjAxNy8x/MC9hc2hva2EuanBn" alt="" height="90px" width="100px"></a>
+            <p>
+                🌺 Ashoka Tree (अशोक)
+
+                 <br>
+                <br>
+The Ashoka Tree (Saraca asoca) is admired for its bright orange-red flowers and elegant appearance. It has significant medicinal value in Ayurveda, especially in treating various health conditions. In Indian culture, the tree is associated with love, beauty, and happiness.
+            </p></div>
+        <div class="one">   
+           <a href=""> <img src="https://imgs.search.brave.com/1ZeUwdTtXUMamMZsMTpNiRya-ogosXhTkMv2DvEhq5o/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9mbG93/ZXJhdXJhLWJsb2ct/aW1nLnMzLmFwLXNv/dXRoLTEuYW1hem9u/YXdzLmNvbS9MdWNr/eStQbGFudHMvdHVs/c2ktY292ZXItaW1h/Z2UuanBn" alt="" height="90px" width="100px"></a>
+            <p>
+                🌿 Tulsi Plant (तुलसी)
+                 <br>
+                <br>
+Tulsi (Ocimum tenuiflorum), also known as Holy Basil, is a sacred plant found in many Indian households. It is highly valued for its medicinal properties, especially in boosting immunity and treating common illnesses like cough and cold. Tulsi also helps purify the air and is worshipped daily in many homes
+            </p></div>
+        <div class="one">   
+           <a href=""> <img src="https://imgs.search.brave.com/_WcPBw-jpFrwKgA8qQeB9UYiH2uqwT6-ICt4-Yf66Ik/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE5/NTk5NjMxOS9waG90/by9hLWZhcm1lci10/YXBwaW5nLWEtcnVi/YmVyLXRyZWUtd2l0/aC1hLXRyYWRpdGlv/bmFsLWtuaWZlLXRv/b2wtaW4tYS1wbGFu/dGF0aW9uLndlYnA_/YT0xJmI9MSZzPTYx/Mng2MTImdz0wJms9/MjAmYz11eE56WUNz/dmc5WmRla1ZLNG9J/OG03M3dmNTE3Tmg2/ZEE0VHZTYmhQMUdn/PQ" alt="" height="90px" width="100px"></a>
+            <p>🌱 Rubber Tree
+                 <br>
+                <br>
+The Rubber Tree (Ficus elastica) is known for producing latex, which is used to make rubber products. It is also popular as an indoor plant because it helps improve air quality. In addition to its industrial importance, it adds greenery and beauty to the environment</p></div>
+    </div>
+</body>
+</html>
